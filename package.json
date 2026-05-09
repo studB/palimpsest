@@ -1,8 +1,20 @@
 {
   "name": "palimpsest",
-  "version": "0.1.0",
-  "module": "index.ts",
+  "version": "0.2.0",
   "type": "module",
+  "bin": {
+    "pamp": "./dist/pamp.js"
+  },
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
